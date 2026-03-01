@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+prompts/
+push_prompts.py
+*.jpeg
+*.jpg
+*.png
